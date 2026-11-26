@@ -1,4 +1,4 @@
-# Project 2 Analysis
+# Data Skills And Jobs Analysis Part II Analysis
 
 ## Introduction
 
@@ -47,19 +47,19 @@ The dataset used for this project contains real-world data science job informati
 - Transformed each query by changing column types, removing unnecessary columns, cleaning text to eliminate specific words, and trimming excess whitespace.
 
 - 📊 **data_jobs_all**  
-![data_jobs_all transform](../Recourses/2_Project_Analysis_Screenshot1.png)
+<img width="244" height="312" alt="2_Project_Analysis_Screenshot1" src="https://github.com/user-attachments/assets/aa5489b1-8e25-4e71-9cc1-32db4dc96811" />
 
 - 🛠️ **data_job_skills**  
-![data_job_skills transform](../Recourses/2_Project_Analysis_Screenshot2.png)
+<img width="243" height="328" alt="2_Project_Analysis_Screenshot2" src="https://github.com/user-attachments/assets/f16b5077-913d-4e30-b08e-110a3054a8a1" />
 
 #### 🔗 Load
 - Loaded both transformed queries into the workbook, setting the foundation for analysis.
 
 - 📊 **data_jobs_all**  
-![data_jobs_all load](../Recourses/2_Project_Analysis_Screenshot3.png)
+<img width="1916" height="649" alt="2_Project_Analysis_Screenshot3" src="https://github.com/user-attachments/assets/e10c929b-3206-4a43-a071-730a5850b502" />
 
 - 🛠️ **data_job_skills**  
-![data_job_skills load](../Recourses/2_Project_Analysis_Screenshot4.png)
+<img width="1914" height="702" alt="2_Project_Analysis_Screenshot4" src="https://github.com/user-attachments/assets/1e3447a7-1e43-4baf-9487-e465cbc108cd" />
 
 ---
 
@@ -69,7 +69,7 @@ The dataset used for this project contains real-world data science job informati
 - 📈 There is a positive correlation between the number of skills requested in job postings and the median salary, particularly in roles like **Senior Data Engineer** and **Data Scientist**.
 - 💼 Roles that require fewer skills, like **Business Analyst**, tend to offer lower salaries, suggesting that more specialized skill sets command higher market value.
 
-![Skills vs Salary Chart](../Recourses/2_Project_Analysis_Chart1.png)
+<img width="874" height="537" alt="2_Project_Analysis_Chart1" src="https://github.com/user-attachments/assets/6df024d4-a23c-486c-9219-29abadceb725" />
 
 #### 🤔 So What
 - This trend emphasizes the value of acquiring multiple relevant skills, particularly for individuals aiming for higher-paying roles.
